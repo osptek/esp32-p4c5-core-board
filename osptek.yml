@@ -1,7 +1,7 @@
-id: esp32-p4c5-core-board
-category: core-boards
+id: module-esp32p4c5
+category: modules
 
-title: ESP32-P4C5
+title: ESP32-P4C5 Module
 summary: RISC-V dual-core (ESP32-P4 + ESP32-C5), 16MB Flash, 32MB PSRAM, Wi-Fi 6 & Bluetooth 5, compact stamp-hole module.
 
 specs:

@@ -34,9 +34,9 @@
 
 ## 产品简介
 
-> 📌 当前参数基于 **ESP32-P4 芯片 v3.x 版本**。
+> 📌 以下参数适用于 **P4C5-CORE-N16R32**（ESP32-P4 V3.2）。N32R32 版本配备 32 MB Flash，两款引脚和封装相同。
 
-OSPTEK ESP32P4C5 核心板（ESP32-P4C5-Core）是一款基于乐鑫 ESP32-P4 设计的小尺寸
+OSPTEK ESP32-P4C5 核心板（P4C5-CORE-N16R32）是一款基于乐鑫 ESP32-P4 设计的小尺寸
 邮票孔核心板，板载 16 MB NOR Flash 与 32 MB PSRAM，并集成 ESP32-C5 芯片，提供
 Wi-Fi 6（2.4/5 GHz 双频）与蓝牙 5（LE）无线连接（板载 IPEX 天线接口）。
 
@@ -183,30 +183,30 @@ ESP32-C5 与 ESP32-P4 之间通过 **SDIO + IO** 互联通信，连接关系如�
 
 ## 配套底板
 
-本核心板的配套开发板为 **ESP32-P4C5-Module 开发板**（`esp32-p4c5-module-dev-board`），
+本核心板的配套开发板为 **ESP32-P4C5 开发板**（`devboard-esp32p4c5`），
 板载 USB、MIPI-CSI / MIPI-DSI 等接口，并将核心板引脚全部引出，方便快速评估与二次开发。
 
 <table align="center">
   <tr>
-    <td align="center"><img alt="ESP32-P4C5-Module 开发板正反面" src="./images/dev-board.png" width="360" /></td>
-    <td align="center"><img alt="ESP32-P4C5-Module 开发板斜视图" src="./images/dev-board-angle.png" width="360" /></td>
+    <td align="center"><img alt="ESP32-P4C5 开发板正反面" src="./images/dev-board.png" width="360" /></td>
+    <td align="center"><img alt="ESP32-P4C5 开发板斜视图" src="./images/dev-board-angle.png" width="360" /></td>
   </tr>
 </table>
 
 开发板独立仓库：
 
-- GitHub：<https://github.com/osptek/esp32-p4c5-module-dev-board>
-- Gitee：<https://gitee.com/osptek/esp32-p4c5-module-dev-board>
+- GitHub：<https://github.com/osptek/devboard-esp32p4c5>
+- Gitee：<https://gitee.com/osptek/devboard-esp32p4c5>
 
 ---
 
 ## 仓库结构
 
 ```
-esp32-p4c5-core-board/
+module-esp32p4c5/
 ├── README.md          # 产品说明（本文档）
 ├── README_EN.md       # 英文说明
-├── docs/              # 使用指南、封装库、3D 模型等资料
+├── docs/              # 硬件设计手册、使用指南、封装库、3D 模型等资料
 ├── images/            # README 及文档使用的图片
 └── pages/             # 详细子文档
     ├── 引脚定义.md            # 完整 88 Pin 引脚定义表（中文）
@@ -219,12 +219,12 @@ esp32-p4c5-core-board/
 
 ### 本产品资料
 
-- [ESP32-P4C5-Core 核心板使用指南（中文）](./docs/ESP32-P4C5-Core核心板_使用指南2026.1.6.pdf)
-- [ESP32-P4C5-Core Core Board User Guide（英文）](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
+- [P4C5-CORE-N16R32 核心板硬件设计手册 V1.1（中文，2026-12-22）](./docs/P4C5-CORE-N16R32_核心板硬件设计手册_V1.1.pdf)
+- [ESP32-P4C5 Module User Guide（英文）](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
 - [ESP32P4C5 模组封装库（原理图 SchLib）](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.SchLib)
 - [ESP32P4C5 模组封装库（PCB PcbLib）](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.PcbLib)
 - [P4 模组 3D 模型（STEP）](./docs/P4%E6%A8%A1%E7%BB%843D%E6%A8%A1%E5%9E%8B.step)
-- [C5 预编译固件 2.12.9（Release，烧 `0x0`）](https://github.com/osptek/esp32-p4c5-core-board/releases/tag/v2.12.9) · [Gitee](https://gitee.com/osptek/esp32-p4c5-core-board/releases/tag/v2.12.9)
+- [C5 预编译固件 2.12.9（Release，烧 `0x0`）](https://github.com/osptek/module-esp32p4c5/releases/tag/v2.12.9) · [Gitee](https://gitee.com/osptek/module-esp32p4c5/releases/tag/v2.12.9)
 
 ### 芯片资料（乐鑫官方）
 

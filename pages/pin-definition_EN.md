@@ -1,6 +1,6 @@
-# ESP32-P4C5 Core Board · Pin Definition
+# ESP32-P4C5 Module · Pin Definition
 
-> Data from Section 3.2 of the user manual. The core board has **88 pins** (stamp holes).
+> The module has **88 pins** (stamp holes).
 > English | [简体中文](引脚定义.md)
 > Back: [← Hardware Resources](../README_EN.md#hardware-resources) ｜ [← Home README](../README_EN.md)
 
@@ -92,7 +92,7 @@
 | 82 | GPIO54 | GPIO54, GMAC_PHY_RXER_PAD, ADC2_CHANNEL5, ANA_COMP1 |
 | 83 | GND | Ground |
 | 84 | RTC_VBAT | Backup power pin (must not be left floating; 2.3–3.6V, can connect to 3.3V) |
-| 85 | ESP_3V3 | Power (core board 3.3V input) |
-| 86 | ESP_3V3 | Power (core board 3.3V input) |
+| 85 | ESP_3V3 | Power (module 3.3V input) |
+| 86 | ESP_3V3 | Power (module 3.3V input) |
 | 87 | CHIP_PU | ESP32-P4 enable pin (no internal RC reset; external reset required) |
 | 88 | GPIO0 | GPIO0, LP_GPIO0, XTAL_32K_N |

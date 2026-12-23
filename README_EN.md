@@ -1,8 +1,8 @@
 <p align="left"><img alt="OSPTEK" src="./images/logo.png" width="200" /></p>
 
-<h1 align="center">OSPTEK ESP32-P4C5 Core Board</h1>
+<h1 align="center">OSPTEK ESP32-P4C5 Module</h1>
 
-<p align="center"><b>High-Performance RISC-V Dual-Core · Powerful Image & Multimedia Processing · Compact Stamp-Hole Core Board</b></p>
+<p align="center"><b>High-Performance RISC-V Dual-Core · Powerful Image & Multimedia Processing · Compact Stamp-Hole Module</b></p>
 
 <p align="center">English | <a href="./README.md">简体中文</a></p>
 
@@ -15,7 +15,7 @@
   <img alt="Size: 25x25 mm" src="https://img.shields.io/badge/Size-25x25_mm-6C5CE7?style=flat-square" />
 </p>
 
-<p align="center"><img alt="OSPTEK ESP32-P4C5 Core Board" src="./images/product.png" width="640" /></p>
+<p align="center"><img alt="OSPTEK ESP32-P4C5 Module" src="./images/product.png" width="640" /></p>
 
 ## Contents
 
@@ -34,9 +34,9 @@
 
 ## Overview
 
-> 📌 The specifications below are based on the **ESP32-P4 chip revision v3.x**.
+> 📌 These specifications cover **P4C5-CORE-N16R32** (ESP32-P4 V3.2). The N32R32 variant has 32 MB of flash and the same pinout and footprint.
 
-The OSPTEK ESP32-P4C5 Core Board (ESP32-P4C5-Core) is a compact stamp-hole core board based on
+The OSPTEK ESP32-P4C5 Module (P4C5-CORE-N16R32) is a compact castellated module based on
 Espressif's ESP32-P4. It features 16 MB onboard NOR Flash and 32 MB PSRAM, and integrates an
 ESP32-C5 chip that provides Wi-Fi 6 (2.4/5 GHz dual-band) and Bluetooth 5 (LE) connectivity
 (onboard IPEX antenna connector).
@@ -144,15 +144,15 @@ The ESP32-P4 main controller integrates two high-performance (HP) RISC-V cores a
 
 ### Block Diagram
 
-<p align="center"><img alt="ESP32-P4C5 Core Board block diagram" src="./images/block-diagram.png" width="620" /></p>
+<p align="center"><img alt="ESP32-P4C5 Module block diagram" src="./images/block-diagram.png" width="620" /></p>
 
 ### Pinout
 
-<p align="center"><img alt="ESP32-P4C5 Core Board pinout" src="./images/pinout.png" width="620" /></p>
+<p align="center"><img alt="ESP32-P4C5 Module pinout" src="./images/pinout.png" width="620" /></p>
 
 ### Pin Definitions
 
-The core board has **88 pins** (stamp-hole) in total. See the full 👉 **[Pin Definition Table](./pages/pin-definition_EN.md)**
+The module has **88 pins** (stamp-hole) in total. See the full 👉 **[Pin Definition Table](./pages/pin-definition_EN.md)**
 
 ### Internal Connection (ESP32-C5 ↔ ESP32-P4)
 
@@ -162,13 +162,13 @@ ESP32-C5 and ESP32-P4 communicate via **SDIO + IO**. The connection is shown bel
 
 ### Dimensions
 
-<p align="center"><img alt="ESP32-P4C5 Core Board dimensions" src="./images/dimensions.png" width="640" /></p>
+<p align="center"><img alt="ESP32-P4C5 Module dimensions" src="./images/dimensions.png" width="640" /></p>
 
 Module dimensions: **25.00 × 25.00 mm** (±0.15 mm).
 
 ### Reflow Profile
 
-<p align="center"><img alt="ESP32-P4C5 Core Board reflow profile" src="./images/reflow-profile.png" width="560" /></p>
+<p align="center"><img alt="ESP32-P4C5 Module reflow profile" src="./images/reflow-profile.png" width="560" /></p>
 
 > Solder: SAC305 lead-free solder; peak temperature 235–250 °C, peak time 30–70 s.
 
@@ -184,28 +184,28 @@ Module dimensions: **25.00 × 25.00 mm** (±0.15 mm).
 
 ## Carrier Board
 
-The matching development board for this core board is the **ESP32-P4C5-Module Dev Board**
-(`esp32-p4c5-module-dev-board`), featuring USB, MIPI-CSI / MIPI-DSI and other interfaces, with all
+The matching development board for this module is the **ESP32-P4C5 Development Board**
+(`devboard-esp32p4c5`), featuring USB, MIPI-CSI / MIPI-DSI and other interfaces, with all
 core-board pins broken out for rapid evaluation and secondary development.
 
 <table align="center">
   <tr>
-    <td align="center"><img alt="ESP32-P4C5-Module Dev Board front and back" src="./images/dev-board.png" width="360" /></td>
-    <td align="center"><img alt="ESP32-P4C5-Module Dev Board angled view" src="./images/dev-board-angle.png" width="360" /></td>
+    <td align="center"><img alt="ESP32-P4C5 Development Board front and back" src="./images/dev-board.png" width="360" /></td>
+    <td align="center"><img alt="ESP32-P4C5 Development Board angled view" src="./images/dev-board-angle.png" width="360" /></td>
   </tr>
 </table>
 
 Dedicated dev-board repository:
 
-- GitHub: <https://github.com/osptek/esp32-p4c5-module-dev-board>
-- Gitee: <https://gitee.com/osptek/esp32-p4c5-module-dev-board>
+- GitHub: <https://github.com/osptek/devboard-esp32p4c5>
+- Gitee: <https://gitee.com/osptek/devboard-esp32p4c5>
 
 ---
 
 ## Repository Structure
 
 ```
-esp32-p4c5-core-board/
+module-esp32p4c5/
 ├── README.md          # Product documentation (Chinese)
 ├── README_EN.md       # Product documentation (English, this file)
 ├── docs/              # user guides, footprint libraries, 3D model
@@ -221,12 +221,12 @@ esp32-p4c5-core-board/
 
 ### This Product
 
-- [ESP32-P4C5-Core Core Board User Guide (EN)](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
-- [ESP32-P4C5-Core 核心板使用指南 (CN)](./docs/ESP32-P4C5-Core核心板_使用指南2026.1.6.pdf)
+- [ESP32-P4C5 Module User Guide (EN)](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
+- [P4C5-CORE-N16R32 Hardware Design Manual V1.1 (Chinese, 2026-12-22)](./docs/P4C5-CORE-N16R32_核心板硬件设计手册_V1.1.pdf)
 - [ESP32P4C5 module footprint library (SchLib)](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.SchLib)
 - [ESP32P4C5 module footprint library (PcbLib)](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.PcbLib)
 - [P4 module 3D model (STEP)](./docs/P4%E6%A8%A1%E7%BB%843D%E6%A8%A1%E5%9E%8B.step)
-- [C5 firmware 2.12.9 (Release, flash `0x0`)](https://github.com/osptek/esp32-p4c5-core-board/releases/tag/v2.12.9) · [Gitee](https://gitee.com/osptek/esp32-p4c5-core-board/releases/tag/v2.12.9)
+- [C5 firmware 2.12.9 (Release, flash `0x0`)](https://github.com/osptek/module-esp32p4c5/releases/tag/v2.12.9) · [Gitee](https://gitee.com/osptek/module-esp32p4c5/releases/tag/v2.12.9)
 
 ### Chip Documentation (Espressif)
 

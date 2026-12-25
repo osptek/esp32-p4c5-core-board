@@ -15,7 +15,7 @@
   <img alt="Size: 25x25 mm" src="https://img.shields.io/badge/Size-25x25_mm-6C5CE7?style=flat-square" />
 </p>
 
-<p align="center"><img alt="OSPTEK ESP32-P4C5 Module" src="./images/product.png" width="640" /></p>
+<p align="center"><img alt="OSPTEK P4C5-CORE-N16R32 module with RF shield" src="./images/p4c5-core.jpg" width="480" /></p>
 
 ## Contents
 
@@ -42,6 +42,8 @@ ESP32-C5 chip that provides Wi-Fi 6 (2.4/5 GHz dual-band) and Bluetooth 5 (LE) c
 (onboard IPEX antenna connector).
 
 The ESP32-P4 main controller integrates two high-performance (HP) RISC-V cores and one low-power (LP) core, running at up to 400 MHz. It includes a JPEG codec, Pixel Processing Accelerator (PPA), H.264 video encoder, Image Signal Processor (ISP) and MIPI interfaces, delivering powerful image and multimedia processing capability.
+
+<p align="center"><img alt="P4C5-CORE-N16R32 front and rear views" src="./images/views-en.jpg" width="640" /></p>
 
 ---
 
@@ -162,7 +164,7 @@ ESP32-C5 and ESP32-P4 communicate via **SDIO + IO**. The connection is shown bel
 
 ### Dimensions
 
-<p align="center"><img alt="ESP32-P4C5 Module dimensions" src="./images/dimensions.png" width="640" /></p>
+<p align="center"><img alt="P4C5-CORE-N16R32 front and side dimensions" src="./images/dimensions-en.jpg" width="640" /></p>
 
 Module dimensions: **25.00 × 25.00 mm** (±0.15 mm).
 
@@ -187,13 +189,6 @@ Module dimensions: **25.00 × 25.00 mm** (±0.15 mm).
 The matching development board for this module is the **ESP32-P4C5 Development Board**
 (`devboard-esp32p4c5`), featuring USB, MIPI-CSI / MIPI-DSI and other interfaces, with all
 core-board pins broken out for rapid evaluation and secondary development.
-
-<table align="center">
-  <tr>
-    <td align="center"><img alt="ESP32-P4C5 Development Board front and back" src="./images/dev-board.png" width="360" /></td>
-    <td align="center"><img alt="ESP32-P4C5 Development Board angled view" src="./images/dev-board-angle.png" width="360" /></td>
-  </tr>
-</table>
 
 Dedicated dev-board repository:
 

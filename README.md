@@ -15,7 +15,7 @@
   <img alt="Size: 25x25 mm" src="https://img.shields.io/badge/Size-25x25_mm-6C5CE7?style=flat-square" />
 </p>
 
-<p align="center"><img alt="OSPTEK ESP32-P4C5 核心板产品图" src="./images/product.png" width="640" /></p>
+<p align="center"><img alt="OSPTEK P4C5-CORE-N16R32 带屏蔽罩核心板" src="./images/p4c5-core.jpg" width="480" /></p>
 
 ## 目录
 
@@ -41,6 +41,8 @@ OSPTEK ESP32-P4C5 核心板（P4C5-CORE-N16R32）是一款基于乐鑫 ESP32-P4 
 Wi-Fi 6（2.4/5 GHz 双频）与蓝牙 5（LE）无线连接（板载 IPEX 天线接口）。
 
 主控 ESP32-P4 内置 2 个高性能（HP）RISC-V 内核和 1 个低功耗（LP）内核，主频高达 400 MHz；集成 JPEG 编解码器、像素处理加速器（PPA）、H.264 视频编码器、图像信号处理器（ISP）和 MIPI 接口，具备强大的图像与多媒体处理能力。
+
+<p align="center"><img alt="P4C5-CORE-N16R32 正面与背面" src="./images/views-cn.jpg" width="640" /></p>
 
 ---
 
@@ -161,7 +163,7 @@ ESP32-C5 与 ESP32-P4 之间通过 **SDIO + IO** 互联通信，连接关系如�
 
 ### 尺寸图
 
-<p align="center"><img alt="ESP32-P4C5 核心板尺寸图" src="./images/dimensions.png" width="640" /></p>
+<p align="center"><img alt="P4C5-CORE-N16R32 正视图与侧视图尺寸" src="./images/dimensions-cn.jpg" width="640" /></p>
 
 模块尺寸 **25.00 × 25.00 mm**（±0.15 mm）。
 
@@ -185,13 +187,6 @@ ESP32-C5 与 ESP32-P4 之间通过 **SDIO + IO** 互联通信，连接关系如�
 
 本核心板的配套开发板为 **ESP32-P4C5 开发板**（`devboard-esp32p4c5`），
 板载 USB、MIPI-CSI / MIPI-DSI 等接口，并将核心板引脚全部引出，方便快速评估与二次开发。
-
-<table align="center">
-  <tr>
-    <td align="center"><img alt="ESP32-P4C5 开发板正反面" src="./images/dev-board.png" width="360" /></td>
-    <td align="center"><img alt="ESP32-P4C5 开发板斜视图" src="./images/dev-board-angle.png" width="360" /></td>
-  </tr>
-</table>
 
 开发板独立仓库：
 

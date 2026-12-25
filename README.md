@@ -206,7 +206,7 @@ ESP32-C5 与 ESP32-P4 之间通过 **SDIO + IO** 互联通信，连接关系如�
 module-esp32p4c5/
 ├── README.md          # 产品说明（本文档）
 ├── README_EN.md       # 英文说明
-├── docs/              # 硬件设计手册、使用指南、封装库、3D 模型等资料
+├── docs/              # 硬件设计手册、封装库、3D 模型等资料
 ├── images/            # README 及文档使用的图片
 └── pages/             # 详细子文档
     ├── 引脚定义.md            # 完整 88 Pin 引脚定义表（中文）
@@ -220,7 +220,7 @@ module-esp32p4c5/
 ### 本产品资料
 
 - [P4C5-CORE-N16R32 核心板硬件设计手册 V1.1（中文，2026-12-22）](./docs/P4C5-CORE-N16R32_核心板硬件设计手册_V1.1.pdf)
-- [ESP32-P4C5 Module User Guide（英文）](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
+- [P4C5-CORE-N16R32 核心板硬件设计手册 V1.1（英文，2026-12-22）](./docs/P4C5-CORE-N16R32_Hardware_Design_Manual_V1.1_EN.pdf)
 - [ESP32P4C5 模组封装库（原理图 SchLib）](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.SchLib)
 - [ESP32P4C5 模组封装库（PCB PcbLib）](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.PcbLib)
 - [P4 模组 3D 模型（STEP）](./docs/P4%E6%A8%A1%E7%BB%843D%E6%A8%A1%E5%9E%8B.step)

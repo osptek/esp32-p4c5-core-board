@@ -208,7 +208,7 @@ Dedicated dev-board repository:
 module-esp32p4c5/
 ├── README.md          # Product documentation (Chinese)
 ├── README_EN.md       # Product documentation (English, this file)
-├── docs/              # user guides, footprint libraries, 3D model
+├── docs/              # hardware design manuals, footprint libraries, 3D model
 ├── images/            # Images used in README & docs
 └── pages/             # Detailed sub-documents
     ├── 引脚定义.md            # Full 88-pin definition table (Chinese)
@@ -221,7 +221,7 @@ module-esp32p4c5/
 
 ### This Product
 
-- [ESP32-P4C5 Module User Guide (EN)](./docs/ESP32-P4C5-Core_User%20Guide%2020260521.pdf)
+- [P4C5-CORE-N16R32 Core Module Hardware Design Manual V1.1 (English, 2026-12-22)](./docs/P4C5-CORE-N16R32_Hardware_Design_Manual_V1.1_EN.pdf)
 - [P4C5-CORE-N16R32 Hardware Design Manual V1.1 (Chinese, 2026-12-22)](./docs/P4C5-CORE-N16R32_核心板硬件设计手册_V1.1.pdf)
 - [ESP32P4C5 module footprint library (SchLib)](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.SchLib)
 - [ESP32P4C5 module footprint library (PcbLib)](./docs/ESP32P4C5%E6%A8%A1%E7%BB%84%E5%B0%81%E8%A3%85.PcbLib)
